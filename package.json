@@ -1,0 +1,27 @@
+{
+  "name": "snk3d-conector",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SNK3D Conector: liga as impressoras 3D da rede local ao SNK3D.",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --target=node22 --format=cjs --outfile=dist/conector.cjs",
+    "start": "node dist/conector.cjs",
+    "test": "vitest run",
+    "sea": "node scripts/sea.mjs"
+  },
+  "dependencies": {
+    "mqtt": "^5.10.0",
+    "selfsigned": "^2.4.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.12",
+    "esbuild": "^0.24.0",
+    "postject": "^1.0.0-alpha.6",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
